@@ -55,6 +55,16 @@
   study (`experiments/explore.py`), not vibes.
 - **One-command launch** on Windows, macOS and Linux.
 
+## 📸 Screenshots
+
+Forecast, recent price and model comparison:
+
+![Dashboard — forecast and model comparison](screenshot-dark.png)
+
+Diagnostics — confusion matrix, ROC curve and feature importance:
+
+![Dashboard — diagnostics](screenshot-light.png)
+
 ## ⚡ Quick start
 
 Clone the repo, then run a single command — it installs dependencies, starts
