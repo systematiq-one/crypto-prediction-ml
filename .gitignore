@@ -1,0 +1,20 @@
+# Secrets & runtime
+.env
+.streamlit_pid
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Archived experiment scripts (kept locally, not published)
+legacy/
+
+# Editor / tooling
+CLAUDE.md
+.claude/
+.idea/
+.vscode/
+.DS_Store
